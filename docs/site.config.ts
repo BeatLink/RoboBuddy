@@ -13,11 +13,11 @@ function repository_files(): ExtraFile[] {
 export default define_site({
   title: "RoboBuddy",
   description: "Animated robot eyes and a mouth on a canvas, with composable moods.",
-  site: "https://x-tech-laboratories.github.io",
+  site: "https://beatlink.github.io",
   base: "/RoboBuddy/",
   content: ".",
-  social: [{ icon: "github", label: "GitHub", href: "https://github.com/x-tech-laboratories/RoboBuddy" }],
-  edit_link: "https://github.com/x-tech-laboratories/RoboBuddy/edit/main/docs/",
+  social: [{ icon: "github", label: "GitHub", href: "https://github.com/BeatLink/RoboBuddy" }],
+  edit_link: "https://github.com/BeatLink/RoboBuddy/edit/main/docs/",
   last_updated: true,
   theme_key: "robobuddy-docs-theme",
   css: [

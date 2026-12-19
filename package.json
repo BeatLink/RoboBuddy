@@ -5,7 +5,7 @@
   "license": "GPL-3.0-or-later",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/x-tech-laboratories/RoboBuddy.git"
+    "url": "git+https://github.com/BeatLink/RoboBuddy.git"
   },
   "type": "module",
   "main": "./dist/robobuddy.js",

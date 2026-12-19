@@ -5,7 +5,7 @@
 A TypeScript port of [FluxGarage RoboEyes](https://github.com/FluxGarage/RoboEyes) v1.1.1 by Dennis Hoelscher,
 drawing on a `<canvas>`, plus a mouth. GPL-3.0-or-later, like the original (see `LICENSE`).
 
-**[Live demo](https://x-tech-laboratories.github.io/RoboBuddy/demo.html)** · [Docs](https://x-tech-laboratories.github.io/RoboBuddy/)
+**[Live demo](https://beatlink.github.io/RoboBuddy/demo.html)** · [Docs](https://beatlink.github.io/RoboBuddy/)
 
 ## Use
 
@@ -239,6 +239,6 @@ change a setting. Your work is kept in the browser between visits.
 `npm run dist` (needs `tsc`) writes `dist/robobuddy.js`, `dist/config.js`, their `.d.ts` files and
 `dist/robobuddy.global.js`.
 
-`dist/` is committed, so installing straight from GitHub (`npm install github:x-tech-laboratories/RoboBuddy`) needs
+`dist/` is committed, so installing straight from GitHub (`npm install github:BeatLink/RoboBuddy`) needs
 no build. The script is called `dist`, not `build`, because npm installs a git dependency with a `build` script in
 full to prepare it, which also breaks offline installs such as Nix's.
